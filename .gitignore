@@ -1,0 +1,22 @@
+# Virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Video files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Subtitle files
+*.srt
+
+# Model cache
+*.bin
+.cache/
+models/
+
+# OS files
+.DS_Store
+Thumbs.db
